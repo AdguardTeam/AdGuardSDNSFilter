@@ -3,7 +3,7 @@
 ! Description: Filter composed of several other filters (AdGuard Base filter, Tracking Protection filter, Mobile ads filter, EasyList, EasyPrivacy, etc) and simplified specifically to be better compatible with DNS-level ad blocking.
 ! Homepage: https://github.com/AdguardTeam/AdguardSDNSFilter
 ! License: https://github.com/AdguardTeam/AdguardSDNSFilter/blob/master/LICENSE
-! Last modified: 2026-11-30T10:10:53.105Z
+! Last modified: 2026-11-30T10:14:40.530Z
 !
 ! Compiled by @adguard/hostlist-compiler v2.1.0
 !
@@ -46909,7 +46909,6 @@ dlsdk.appsflyer.com^
 ||atgt.grafana.com^
 ||satgt.grafana.com^
 ||contoso-my.sharepoint.com^
-||target.microsoft.com^
 ||csvt002.harrisbank.com^
 ||csvt003.harrismycfo.com^
 ||csvt005.heretakethewheel.com^
