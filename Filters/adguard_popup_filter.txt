@@ -3,13 +3,12 @@
 ! Description: Filter includes rules for sites that open in a new window, composed from AdGuard, EasyList, ABPindo filters and improved for compatibility with DNS-level pop-up blocking.
 ! Homepage: https://github.com/AdguardTeam/AdguardSDNSFilter
 ! License: https://github.com/AdguardTeam/AdguardSDNSFilter/blob/master/LICENSE
-! Last modified: 2026-12-02T22:12:18.039Z
+! Last modified: 2026-12-03T00:34:15.145Z
 !
 ! Compiled by @adguard/hostlist-compiler v2.1.0
 !
 ||adfractal.com^$dnsrewrite=ad-block.dns.adguard.com
 ||runative-syndicate.com^$dnsrewrite=ad-block.dns.adguard.com
-||insightjs.com^$dnsrewrite=ad-block.dns.adguard.com
 ||insightjs.org^$dnsrewrite=ad-block.dns.adguard.com
 ||dga9amo.website^$dnsrewrite=ad-block.dns.adguard.com
 ||profitableratecpmnetwork.com^$dnsrewrite=ad-block.dns.adguard.com
@@ -20,7 +19,6 @@
 ||dtzgbt.com^$dnsrewrite=ad-block.dns.adguard.com
 ||trackinginwtd.pro^$dnsrewrite=ad-block.dns.adguard.com
 ||hentheautumnca.org^$dnsrewrite=ad-block.dns.adguard.com
-||greekexternal.com^$dnsrewrite=ad-block.dns.adguard.com
 ||emgthroposit.org^$dnsrewrite=ad-block.dns.adguard.com
 ||degreeeruptionpredator.com^$dnsrewrite=ad-block.dns.adguard.com
 ||supersedeaccolade.com^$dnsrewrite=ad-block.dns.adguard.com
@@ -30,7 +28,6 @@
 ||mercu-wgp.com^$dnsrewrite=ad-block.dns.adguard.com
 ||dzqxwy.com^$dnsrewrite=ad-block.dns.adguard.com
 ||ormatenqron.com^$dnsrewrite=ad-block.dns.adguard.com
-||pulse.neurostreamlink10.cfd^$dnsrewrite=ad-block.dns.adguard.com
 ||dskcwz.com^$dnsrewrite=ad-block.dns.adguard.com
 ||clk.ourdream.ai^$dnsrewrite=ad-block.dns.adguard.com
 ||twimg.cash^$dnsrewrite=ad-block.dns.adguard.com
@@ -40,7 +37,6 @@
 ||betus.com.pa^$dnsrewrite=ad-block.dns.adguard.com
 ||as-pet.ams3.cdn.digitaloceanspaces.com^$dnsrewrite=ad-block.dns.adguard.com
 ||lust-girls.com^$dnsrewrite=ad-block.dns.adguard.com
-||wizensbuphaga.sh^$dnsrewrite=ad-block.dns.adguard.com
 ||happyleafmotion.com^$dnsrewrite=ad-block.dns.adguard.com
 ||offer-extensions.com^$dnsrewrite=ad-block.dns.adguard.com
 ||frhiys.com^$dnsrewrite=ad-block.dns.adguard.com
@@ -50,11 +46,9 @@
 ||freebestgames2025.com^$dnsrewrite=ad-block.dns.adguard.com
 ||b-short.link^$dnsrewrite=ad-block.dns.adguard.com
 ||go.gsrv.dev^$dnsrewrite=ad-block.dns.adguard.com
-||kjfmvnuri.click^$dnsrewrite=ad-block.dns.adguard.com
 ||host69k.cfd^$dnsrewrite=ad-block.dns.adguard.com
 ||druggedrat.com^$dnsrewrite=ad-block.dns.adguard.com
 ||sv1291.space^$dnsrewrite=ad-block.dns.adguard.com
-||ejretpiytkcna.website^$dnsrewrite=ad-block.dns.adguard.com
 ||sparrowcanned.com^$dnsrewrite=ad-block.dns.adguard.com
 ||dwlv.xyz^$dnsrewrite=ad-block.dns.adguard.com
 ||host40x.cfd^$dnsrewrite=ad-block.dns.adguard.com
@@ -75,13 +69,8 @@
 ||hostk.cfd^$dnsrewrite=ad-block.dns.adguard.com
 ||dipperflightrecommend.com^$dnsrewrite=ad-block.dns.adguard.com
 ||stinafulltiukmep.org^$dnsrewrite=ad-block.dns.adguard.com
-||parcelconsists.com^$dnsrewrite=ad-block.dns.adguard.com
-||protect-myphone.com^$dnsrewrite=ad-block.dns.adguard.com
 ||sosalkebab.com^$dnsrewrite=ad-block.dns.adguard.com
-||droplink.digital^$dnsrewrite=ad-block.dns.adguard.com
-||flaegrudad.com^$dnsrewrite=ad-block.dns.adguard.com
 ||cloudshielders.com^$dnsrewrite=ad-block.dns.adguard.com
-||tdcegypt.com^$dnsrewrite=ad-block.dns.adguard.com
 ||cractivator.com^$dnsrewrite=ad-block.dns.adguard.com
 ||update-macosx.com^$dnsrewrite=ad-block.dns.adguard.com
 ||orlovskyi.com^$dnsrewrite=ad-block.dns.adguard.com
@@ -91,11 +80,8 @@
 ||wmctjd.com^$dnsrewrite=ad-block.dns.adguard.com
 ||buoydeparturediscontent.com^$dnsrewrite=ad-block.dns.adguard.com
 ||plush-abuse.com^$dnsrewrite=ad-block.dns.adguard.com
-||obnoljac.com^$dnsrewrite=ad-block.dns.adguard.com
 ||zipup.click^$dnsrewrite=ad-block.dns.adguard.com
 ||cpmemes.cfd^$dnsrewrite=ad-block.dns.adguard.com
-||fileescd.cfd^$dnsrewrite=ad-block.dns.adguard.com
-||productdownload.pro^$dnsrewrite=ad-block.dns.adguard.com
 ||catoixeam.click^$dnsrewrite=ad-block.dns.adguard.com
 ||trgfx.b-cdn.net^$dnsrewrite=ad-block.dns.adguard.com
 ||westfile-dl.click^$dnsrewrite=ad-block.dns.adguard.com
@@ -107,34 +93,22 @@
 ||4bind2.cfd^$dnsrewrite=ad-block.dns.adguard.com
 ||splendlddate.com^$dnsrewrite=ad-block.dns.adguard.com
 ||tds.favbet.partners^$dnsrewrite=ad-block.dns.adguard.com
-||pbl3citto.com^$dnsrewrite=ad-block.dns.adguard.com
 ||pnwrs5xz.click^$dnsrewrite=ad-block.dns.adguard.com
 ||kdnvieos.my^$dnsrewrite=ad-block.dns.adguard.com
-||ufbcrgms.com^$dnsrewrite=ad-block.dns.adguard.com
 ||directone.xyz^$dnsrewrite=ad-block.dns.adguard.com
-||dramaticsalad.com^$dnsrewrite=ad-block.dns.adguard.com
 ||debridleech.com^$dnsrewrite=ad-block.dns.adguard.com
-||trckkkk.com^$dnsrewrite=ad-block.dns.adguard.com
-||loowhujoom.net^$dnsrewrite=ad-block.dns.adguard.com
 ||glugherg.net^$dnsrewrite=ad-block.dns.adguard.com
-||feckurteg.net^$dnsrewrite=ad-block.dns.adguard.com
 ||speedybytes.cfd^$dnsrewrite=ad-block.dns.adguard.com
 ||directsnap.click^$dnsrewrite=ad-block.dns.adguard.com
 ||land.izuchai.dance^$dnsrewrite=ad-block.dns.adguard.com
-||wobbly-birth.com^$dnsrewrite=ad-block.dns.adguard.com
 ||movies-watch-time.club^$dnsrewrite=ad-block.dns.adguard.com
-||jhu8u9.pro^$dnsrewrite=ad-block.dns.adguard.com
-||fdolspwa.my^$dnsrewrite=ad-block.dns.adguard.com
 ||predictivadnetwork.com^$dnsrewrite=ad-block.dns.adguard.com
 ||tracking.pretrackings.com^$dnsrewrite=ad-block.dns.adguard.com
 ||eyewondermedia.com^$dnsrewrite=ad-block.dns.adguard.com
 ||my.toruftuiov.com^$dnsrewrite=ad-block.dns.adguard.com
 ||esvpnjdntgr.com^$dnsrewrite=ad-block.dns.adguard.com
 ||countabledawdlerunaudited.com^$dnsrewrite=ad-block.dns.adguard.com
-||lmj8i.pro^$dnsrewrite=ad-block.dns.adguard.com
-||ytru4.pro^$dnsrewrite=ad-block.dns.adguard.com
 ||get.stoplocker.com^$dnsrewrite=ad-block.dns.adguard.com
-||globalwoldsinc.com^$dnsrewrite=ad-block.dns.adguard.com
 ||randomadsrv.com^$dnsrewrite=ad-block.dns.adguard.com
 ||crmentjg.com^$dnsrewrite=ad-block.dns.adguard.com
 ||crmtt.livejasmin.com^$dnsrewrite=ad-block.dns.adguard.com
@@ -143,7 +117,6 @@
 ||wenoolgo.icu^$dnsrewrite=ad-block.dns.adguard.com
 ||s.pemsrv.com^$dnsrewrite=ad-block.dns.adguard.com
 ||primeleech.com^$dnsrewrite=ad-block.dns.adguard.com
-||malikiresids.com^$dnsrewrite=ad-block.dns.adguard.com
 ||dlmonitize.com^$dnsrewrite=ad-block.dns.adguard.com
 ||beyourxfriend.com^$dnsrewrite=ad-block.dns.adguard.com
 ||a.labadena.com^$dnsrewrite=ad-block.dns.adguard.com
@@ -158,18 +131,15 @@
 ||yieldtrk.com^$dnsrewrite=ad-block.dns.adguard.com
 ||antivi.xyz^$dnsrewrite=ad-block.dns.adguard.com
 ||myreqdcompany.com^$dnsrewrite=ad-block.dns.adguard.com
-||impresivedate.com^$dnsrewrite=ad-block.dns.adguard.com
 ||datingmeetnet.com^$dnsrewrite=ad-block.dns.adguard.com
 ||celxkpdir.com^$dnsrewrite=ad-block.dns.adguard.com
 ||vlcdownloads.com^$dnsrewrite=ad-block.dns.adguard.com
-||theupgradedata.com^$dnsrewrite=ad-block.dns.adguard.com
 ||ckl.fbmedia-ckl.com^$dnsrewrite=ad-block.dns.adguard.com
 ||uoutube.com^$dnsrewrite=ad-block.dns.adguard.com
 ||searchmarquis.com^$dnsrewrite=ad-block.dns.adguard.com
 ||updatemobilee.com^$dnsrewrite=ad-block.dns.adguard.com
 ||impreslvedate.com^$dnsrewrite=ad-block.dns.adguard.com
 ||brazzerssurvey.com^$dnsrewrite=ad-block.dns.adguard.com
-||hot-dating-here.life^$dnsrewrite=ad-block.dns.adguard.com
 ||idreamed.com^$dnsrewrite=ad-block.dns.adguard.com
 ||familialsimulation.com^$dnsrewrite=ad-block.dns.adguard.com
 ||clickcanoe.com^$dnsrewrite=ad-block.dns.adguard.com
@@ -178,13 +148,11 @@
 ||wonderful-day.club^$dnsrewrite=ad-block.dns.adguard.com
 ||japanhotties.jp^$dnsrewrite=ad-block.dns.adguard.com
 ||getmackeepersoftpro.xyz^$dnsrewrite=ad-block.dns.adguard.com
-||pressizer.net^$dnsrewrite=ad-block.dns.adguard.com
 ||se05.biz^$dnsrewrite=ad-block.dns.adguard.com
 ||celeb-trending.com^$dnsrewrite=ad-block.dns.adguard.com
 ||check-update-today.com^$dnsrewrite=ad-block.dns.adguard.com
 ||new-pressroom.com^$dnsrewrite=ad-block.dns.adguard.com
 ||smartmnews.pro^$dnsrewrite=ad-block.dns.adguard.com
-||elxont.com^$dnsrewrite=ad-block.dns.adguard.com
 ||securecd-smnd.com^$dnsrewrite=ad-block.dns.adguard.com
 ||librateam.net^$dnsrewrite=ad-block.dns.adguard.com
 ||centralheat.me^$dnsrewrite=ad-block.dns.adguard.com
@@ -193,7 +161,6 @@
 ||trknex.com^$dnsrewrite=ad-block.dns.adguard.com
 ||slotscity.g2afse.com^$dnsrewrite=ad-block.dns.adguard.com
 ||quitzon.net^$dnsrewrite=ad-block.dns.adguard.com
-||movies-flix.club^$dnsrewrite=ad-block.dns.adguard.com
 ||centent.slreamplay.cc^$dnsrewrite=ad-block.dns.adguard.com
 ||claring-loccelkin.com^$dnsrewrite=ad-block.dns.adguard.com
 ||adp13a.com^$dnsrewrite=ad-block.dns.adguard.com
@@ -212,7 +179,6 @@
 ||tk6if76q.ab1n.net^$dnsrewrite=ad-block.dns.adguard.com
 ||heauty-viesected.com^$dnsrewrite=ad-block.dns.adguard.com
 ||vo2.qrlsx.com^$dnsrewrite=ad-block.dns.adguard.com
-||gsecurecontent.com^$dnsrewrite=ad-block.dns.adguard.com
 ||track.wg-aff.com^$dnsrewrite=ad-block.dns.adguard.com
 ||analyticsq1.com^$dnsrewrite=ad-block.dns.adguard.com
 ||crentgate.com^$dnsrewrite=ad-block.dns.adguard.com
@@ -853,7 +819,6 @@
 ||bngtrak.com^$dnsrewrite=ad-block.dns.adguard.com
 ||all-audio.pro^$dnsrewrite=ad-block.dns.adguard.com
 ||b.we-are-anon.com^$dnsrewrite=ad-block.dns.adguard.com
-||sofq.site^$dnsrewrite=ad-block.dns.adguard.com
 ||iceprogs.ru^$dnsrewrite=ad-block.dns.adguard.com
 ||go.xl.ua^$dnsrewrite=ad-block.dns.adguard.com
 ||go.zdos.ru^$dnsrewrite=ad-block.dns.adguard.com
