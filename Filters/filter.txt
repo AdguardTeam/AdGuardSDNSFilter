@@ -3,7 +3,7 @@
 ! Description: Filter composed of several other filters (AdGuard Base filter, Tracking Protection filter, Mobile ads filter, EasyList, EasyPrivacy, etc) and simplified specifically to be better compatible with DNS-level ad blocking.
 ! Homepage: https://github.com/AdguardTeam/AdguardSDNSFilter
 ! License: https://github.com/AdguardTeam/AdguardSDNSFilter/blob/master/LICENSE
-! Last modified: 2026-12-07T12:01:01.342Z
+! Last modified: 2026-12-07T12:13:49.466Z
 !
 ! Compiled by @adguard/hostlist-compiler v2.1.0
 !
@@ -18757,6 +18757,10 @@ charlestownwyllie.oaklawnnonantum.com^
 ||do-not-tracker.org^
 ||eviltracker.net^
 ||trackersimulator.org^
+!
+! NOTE: Specific apps
+!
+||matk.temu.com^
 ||ads-api.x.com^
 ||ads-api.twitter.com^
 ! Apps of Naver Corp https://github.com/AdguardTeam/AdguardFilters/pull/100824
@@ -137338,6 +137342,7 @@ dlsdk.appsflyer.com^
 ||adpass.co.uk^
 ||adpatrof.com^
 ||adperium.com^
+||adpfubcpihij.in^
 ||adpicmedia.net^
 ||adpinion.com^
 ||adpionier.de^
@@ -140230,6 +140235,7 @@ dlsdk.appsflyer.com^
 ||bestgirlsjourneys.com^
 ||bestialanacompulsive.com^
 ||bestidate4you.com^
+||bestingevils.com^
 ||bestonlinecasino.club^
 ||bestowmeasurement.com^
 ||bestrevenuenetwork.com^
@@ -162268,6 +162274,7 @@ dlsdk.appsflyer.com^
 ||offspringtenchocolate.com^
 ||offspringthisscarcely.com^
 ||ofgbrixdfnebe.site^
+||ofgfkiot.in^
 ||ofgxwyvlechxd.site^
 ||ofhkcsf.com^
 ||ofiywatidyhuq.site^
@@ -169022,6 +169029,7 @@ dlsdk.appsflyer.com^
 ||sclmbsrsdvcnx.site^
 ||scloluzwgfdvr.website^
 ||scmfdhzvvw.com^
+||scmqvkssetqlh.website^
 ||scnd-tr.com^
 ||scnkklarfmvac.online^
 ||scnkzannzapes.site^
