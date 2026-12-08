@@ -1,3 +1,6 @@
+! https://github.com/AdguardTeam/AdguardFilters/issues/248403
+! Blocked by CNAME actonsoftware.com
+@@||tourism.visitorlando.com^|
 ! https://github.com/AdguardTeam/AdGuardSDNSFilter/issues/2134
 ! Blocked by CNAME omtrdc.net
 @@||analytics.cibc.com^|
