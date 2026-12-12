@@ -3,7 +3,7 @@
 ! Description: Filter composed of several other filters (AdGuard Base filter, Tracking Protection filter, Mobile ads filter, EasyList, EasyPrivacy, etc) and simplified specifically to be better compatible with DNS-level ad blocking.
 ! Homepage: https://github.com/AdguardTeam/AdguardSDNSFilter
 ! License: https://github.com/AdguardTeam/AdguardSDNSFilter/blob/master/LICENSE
-! Last modified: 2026-12-12T06:17:11.132Z
+! Last modified: 2026-12-12T08:13:38.369Z
 !
 ! Compiled by @adguard/hostlist-compiler v2.1.0
 !
@@ -12670,6 +12670,8 @@ vkcdnservice.appspot.com^
 !
 ! NOTE: Regular rules
 !
+||prod.events.mwm-publishing-platform.mwmwebapis.com^
+||vitals-prod-*.run.app^
 ||umami.reelix.ac^
 ||analytics.cinecat.eu^
 ||leo-common.hepsiburada.com^
@@ -143486,6 +143488,7 @@ dlsdk.appsflyer.com^
 ||caudexintrine.com^
 ||causeyexonian.com^
 ||causflivver.cyou^
+||cauteryjoey.com^
 ||cautionpepraising.com^
 ||cautiouslyanalysecrystal.com^
 ||caveletganoine.qpon^
@@ -146845,6 +146848,7 @@ dlsdk.appsflyer.com^
 ||disappearsurgery.com^
 ||disasterpreserved.com^
 ||disastrous-list.com^
+||disazoceasinghamilt.cyou^
 ||disbodyfashing.cfd^
 ||disbudswraths.com^
 ||discedebollen.click^
@@ -148002,6 +148006,7 @@ dlsdk.appsflyer.com^
 ||duhxgrfaziemg.site^
 ||dujmhxypzptan.space^
 ||dukerationpecial.com^
+||dukerigger.com^
 ||dukhntrona.rest^
 ||dukjinqup.in^
 ||dukltbnagegre.space^
@@ -157527,6 +157532,7 @@ dlsdk.appsflyer.com^
 ||jumbo-order.com^
 ||jumboaffiliates.com^
 ||jumbopassenger.pro^
+||jumbosundoers.com^
 ||jumentundrew.cyou^
 ||jumjfnrzdfwtk.site^
 ||jump-path1.com^
@@ -160833,6 +160839,7 @@ dlsdk.appsflyer.com^
 ||mantoidunleaky.com^
 ||mantuaquatre.cyou^
 ||manufacturemoustache.com^
+||manullocusca.com^
 ||manureads.com^
 ||manurepatronageitalian.com^
 ||manwisetitman.com^
@@ -161592,6 +161599,7 @@ dlsdk.appsflyer.com^
 ||mistryyawnedmorros.cyou^
 ||mistshell.biz^
 ||misty-president.com^
+||mistylond.rest^
 ||mistypechirred.com^
 ||mistysteel.co^
 ||misuragowf.cfd^
@@ -164484,6 +164492,7 @@ dlsdk.appsflyer.com^
 ||ohpfnxpyyrydv.space^
 ||ohpqrilrghtbp.site^
 ||ohptijsw.in^
+||ohqangas.in^
 ||ohqrcabnkurki.space^
 ||ohqvbvnfixpog.online^
 ||ohrbuvljmtckt.site^
@@ -168539,6 +168548,7 @@ dlsdk.appsflyer.com^
 ||qninldlbtihpt.space^
 ||qnjpcchsedxxb.site^
 ||qnjwkwywbkhuq.online^
+||qnmdejhbr.com^
 ||qnohelwotbhhy.online^
 ||qnovvtvp.com^
 ||qnp16tstw.com^
@@ -169543,6 +169553,7 @@ dlsdk.appsflyer.com^
 ||reducedcombat.com^
 ||reduceddiscresolute.com^
 ||reducedoverturn.com^
+||reducestermonstemmed.cfd^
 ||reducingwailingspirit.com^
 ||redughailedlythe.cfd^
 ||reduplgieaway.cyou^
@@ -169996,6 +170007,7 @@ dlsdk.appsflyer.com^
 ||rgpztknkpssmp.space^
 ||rgqneyzmihvdg.space^
 ||rgsampwohebpr.space^
+||rgsleocqgek.com^
 ||rgsoxfrxdalom.website^
 ||rgstispqfesdl.website^
 ||rgubhknmmseuy.space^
@@ -170321,6 +170333,7 @@ dlsdk.appsflyer.com^
 ||rnevxsuzzpohp.website^
 ||rnfdcvpvjcfuc.space^
 ||rnfdgfqnpnpmi.online^
+||rnfm7ovygtil9qqjm.rest^
 ||rngwz7wvh56wvm.cfd^
 ||rngzjeedstbru.online^
 ||rnhonermxddxs.space^
@@ -173037,6 +173050,7 @@ dlsdk.appsflyer.com^
 ||splendidlinen.com^
 ||splendidstone.com^
 ||splendidsugar.com^
+||splendidwave.com^
 ||splhepaqauqdz.site^
 ||splitsorlean.cfd^
 ||splittingpick.com^
@@ -173800,6 +173814,7 @@ dlsdk.appsflyer.com^
 ||surveycozy.com^
 ||surveyinghoarfrost.com^
 ||surveyrengue.cfd^
+||surveyscabbed.com^
 ||surveysnetsman.click^
 ||survivalgiddinessground.com^
 ||survivetumult.com^
@@ -176659,6 +176674,7 @@ dlsdk.appsflyer.com^
 ||unablewhollyold.com^
 ||unacceptable-dad.pro^
 ||unacutedassent.cyou^
+||unacuteloggatillume.cfd^
 ||unafirehogskin.qpon^
 ||unagedsarcous.com^
 ||unagingvb.shop^
@@ -193617,6 +193633,7 @@ dlsdk.appsflyer.com^
 ||exhibitsneeze.com^
 ||exitblocked.com^
 ||expansioneggnog.com^
+||expertfang.com^
 ||exportdialog.com^
 ||extracover.net^
 ||extractobservation.com^
