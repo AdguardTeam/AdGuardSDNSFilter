@@ -3,7 +3,7 @@
 ! Description: Filter includes rules for sites that open in a new window, composed from AdGuard, EasyList, ABPindo filters and improved for compatibility with DNS-level pop-up blocking.
 ! Homepage: https://github.com/AdguardTeam/AdguardSDNSFilter
 ! License: https://github.com/AdguardTeam/AdguardSDNSFilter/blob/master/LICENSE
-! Last modified: 2027-01-01T10:08:22.457Z
+! Last modified: 2027-01-01T12:11:57.984Z
 !
 ! Compiled by @adguard/hostlist-compiler v2.1.0
 !
@@ -224,6 +224,7 @@
 ||905trk.com^$dnsrewrite=ad-block.dns.adguard.com
 ||a-ads.com^$dnsrewrite=ad-block.dns.adguard.com
 ||abadit5rckd.com^$dnsrewrite=ad-block.dns.adguard.com
+||ad.appcounter.net^$dnsrewrite=ad-block.dns.adguard.com
 ||adblock-360.com^$dnsrewrite=ad-block.dns.adguard.com
 ||adblockermax.com^$dnsrewrite=ad-block.dns.adguard.com
 ||adblockerprofessional.com^$dnsrewrite=ad-block.dns.adguard.com
